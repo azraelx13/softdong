@@ -2,7 +2,7 @@ if SHIELD_SOFLE_DONG
 
 # Max 16 characters in keyboard name
 config ZMK_KEYBOARD_NAME
-    default "sofle_dong"
+    default "Sofle"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
