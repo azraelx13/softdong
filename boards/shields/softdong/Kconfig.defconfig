@@ -24,7 +24,7 @@
 #    default 6
 
 #endif
-if SHIELD_SOFLE_DONGLE
+if SHIELD_SOFTDONG
 
 config ZMK_KEYBOARD_NAME
     default "Sofle"
